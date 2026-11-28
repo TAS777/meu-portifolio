@@ -4,7 +4,7 @@
    Dica: use **texto** nos parágrafos do "sobre" para destacar em neon.
    ===================================================================== */
 window.PORTFOLIO = {
-  name: "Seu Nome",
+  name: "Thiago Santos",
   // Texto do logo no menu (ex.: "joao.dev"). Vazio = usa suas iniciais.
   logo: "",
   // Frases que o efeito de digitação alterna no topo do site.
@@ -125,9 +125,9 @@ window.PORTFOLIO = {
   ],
 
   contact: {
-    email: "seuemail@exemplo.com",
-    github: "https://github.com/seuusuario",
-    linkedin: "https://www.linkedin.com/in/seuusuario",
+    email: "thiagosantos77@hotmail.com",
+    github: "https://github.com/TAS777",
+    linkedin: "https://www.linkedin.com/in/thiago-santos-8b64b316a",
     whatsapp: "", // ex.: "5511999999999" (com DDI e DDD, só números)
     message:
       "Estou aberto a vagas de desenvolvedor júnior, estágio e projetos freelance. Me chame para conversar, eu respondo rápido!",
