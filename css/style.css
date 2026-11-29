@@ -258,7 +258,7 @@ main, .footer { position: relative; z-index: 1; }
 .photo { position: relative; width: min(360px, 72vw); aspect-ratio: 1; }
 .photo__ring {
   position: absolute; inset: -5px; border-radius: 50%;
-  background: conic-gradient(from 0deg, var(--cyan), var(--pink), var(--purple), var(--green), var(--cyan));
+  background: conic-gradient(from 0deg, var(--tech-php), var(--tech-js), var(--tech-claude), var(--tech-android), var(--tech-php));
   animation: spin 6s linear infinite;
 }
 .photo__ring::after {
@@ -272,7 +272,7 @@ main, .footer { position: relative; z-index: 1; }
 }
 .photo__orbit::before {
   content: ""; position: absolute; top: 50%; left: -5px; width: 10px; height: 10px; border-radius: 50%;
-  background: var(--green); box-shadow: 0 0 12px var(--green), 0 0 24px var(--green);
+  background: var(--tech-android); box-shadow: 0 0 12px var(--tech-android), 0 0 24px var(--tech-android);
 }
 @keyframes spin { to { transform: rotate(360deg); } }
 .photo__frame {
@@ -295,11 +295,11 @@ main, .footer { position: relative; z-index: 1; }
 .photo.no-photo img { display: none; }
 .photo.no-photo .photo__fallback { display: grid; }
 
-.hud { position: absolute; width: 26px; height: 26px; border: 2px solid var(--cyan); filter: drop-shadow(0 0 6px var(--cyan)); }
-.hud--tl { top: -46px; left: -46px; border-right: 0; border-bottom: 0; }
-.hud--tr { top: -46px; right: -46px; border-left: 0; border-bottom: 0; }
-.hud--bl { bottom: -46px; left: -46px; border-right: 0; border-top: 0; }
-.hud--br { bottom: -46px; right: -46px; border-left: 0; border-top: 0; }
+.hud { position: absolute; width: 26px; height: 26px; border: 2px solid var(--hud, var(--cyan)); filter: drop-shadow(0 0 6px var(--hud, var(--cyan))); }
+.hud--tl { top: -46px; left: -46px; border-right: 0; border-bottom: 0; --hud: var(--tech-php); }
+.hud--tr { top: -46px; right: -46px; border-left: 0; border-bottom: 0; --hud: var(--tech-js); }
+.hud--bl { bottom: -46px; left: -46px; border-right: 0; border-top: 0; --hud: var(--tech-android); }
+.hud--br { bottom: -46px; right: -46px; border-left: 0; border-top: 0; --hud: var(--tech-claude); }
 
 .photo__chips { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
 .chip-float {
@@ -317,11 +317,11 @@ main, .footer { position: relative; z-index: 1; }
 .chip-float:nth-child(4) { bottom: 4%; right: -6%; --accent: var(--purple); animation-delay: -3s; }
 
 /* Destaque por tecnologia: etiquetas da foto e palavras na frase digitada */
-.tech--android { --accent: var(--tech-android); }
-.tech--js { --accent: var(--tech-js); }
-.tech--php { --accent: var(--tech-php); }
-.tech--claude { --accent: var(--tech-claude); }
-.chip-float[class*="tech--"] { color: var(--accent); border-color: var(--accent); }
+/* .chip-float.tech--x vence as regras :nth-child de posição acima */
+.tech--android, .chip-float.tech--android { --accent: var(--tech-android); }
+.tech--js, .chip-float.tech--js { --accent: var(--tech-js); }
+.tech--php, .chip-float.tech--php { --accent: var(--tech-php); }
+.tech--claude, .chip-float.tech--claude { --accent: var(--tech-claude); }
 .hero__role .tech-word {
   color: var(--accent);
   text-shadow: 0 0 14px color-mix(in srgb, var(--accent) 70%, transparent);

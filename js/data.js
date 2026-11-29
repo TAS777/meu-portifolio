@@ -48,7 +48,7 @@ window.PORTFOLIO = {
   // Números de destaque (animados ao aparecer na tela).
   stats: [
     { value: 15, suffix: "+", label: "Projetos criados" },
-    { value: 2, suffix: "+", label: "Anos programando" },
+    { value: 3, suffix: "+", label: "Anos programando" },
     { value: 50, suffix: "+", label: "Tecnologias" },
     { value: 999, suffix: "+", label: "Xícaras de café" },
   ],
@@ -132,17 +132,6 @@ window.PORTFOLIO = {
       image: "",
       category: "Sistema",
       tags: ["PHP", "MySQL", "JavaScript", "PHPMailer", "mPDF", "OpenAI"],
-      repo: "",
-      demo: "",
-      featured: false,
-    },
-    {
-      title: "Bolão da Copa",
-      description:
-        "Plataforma de bolão com cadastro de participantes, palpites, ranking e controle financeiro do jogo.",
-      image: "",
-      category: "Web",
-      tags: ["PHP", "MySQL", "MVC"],
       repo: "",
       demo: "",
       featured: false,
