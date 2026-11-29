@@ -10,7 +10,8 @@ window.PORTFOLIO = {
   // Frases que o efeito de digitação alterna no topo do site.
   roles: [
     "Desenvolvedor Full Stack",
-    "PHP · JavaScript · MySQL",
+    "PHP · Laravel · Vue · TypeScript",
+    "Apps Android com Capacitor",
     "Transformo ideias em código",
   ],
   tagline:
@@ -26,7 +27,7 @@ window.PORTFOLIO = {
   resume: "",
 
   // Etiquetas flutuando ao redor da sua foto (até 4).
-  heroChips: ["PHP", "JavaScript", "MySQL", "Git"],
+  heroChips: ["PHP", "Vue", "Laravel", "Android"],
 
   about: [
     "Olá! Sou **desenvolvedor web** e comecei a programar porque queria entender como as coisas funcionam por trás da tela. Hoje, transformo essa curiosidade em sistemas completos.",
@@ -36,67 +37,125 @@ window.PORTFOLIO = {
 
   // Números de destaque (animados ao aparecer na tela).
   stats: [
-    { value: 10, suffix: "+", label: "Projetos criados" },
+    { value: 15, suffix: "+", label: "Projetos criados" },
     { value: 2, suffix: "+", label: "Anos programando" },
-    { value: 12, suffix: "", label: "Tecnologias" },
+    { value: 50, suffix: "+", label: "Tecnologias" },
     { value: 999, suffix: "+", label: "Xícaras de café" },
   ],
 
+  // Levantado a partir dos projetos reais (htdocs): manifests, imports e CDNs.
   skills: [
-    { group: "Front-end", icon: "</>", items: ["HTML5", "CSS3", "JavaScript", "Responsividade", "Bootstrap"] },
-    { group: "Back-end", icon: "{ }", items: ["PHP", "Node.js", "APIs REST", "MVC"] },
-    { group: "Banco de dados", icon: "DB", items: ["MySQL", "SQL", "Modelagem de dados"] },
-    { group: "Ferramentas", icon: ">_", items: ["Git", "GitHub", "VS Code", "XAMPP", "Figma"] },
+    { group: "Front-end", icon: "</>", items: ["HTML5", "CSS3", "JavaScript (ES Modules)", "TypeScript", "Vue 3", "Pinia", "Vue Router", "Tailwind CSS", "Bootstrap", "Vite", "PWA / Service Worker"] },
+    { group: "Back-end", icon: "{ }", items: ["PHP 8", "Laravel", "Laravel Sanctum", "APIs REST", "MVC", "Composer", "PHPMailer", "Cron jobs", "Python", "Flask"] },
+    { group: "Banco de dados", icon: "DB", items: ["MySQL / MariaDB", "PostgreSQL", "Supabase (Auth + RLS)", "SQLite", "PowerSync (offline-first)", "PDO", "Modelagem de dados"] },
+    { group: "Mobile", icon: "[▯]", items: ["Capacitor (Android)", "Plugins nativos em Java", "GPS / Geolocalização", "Push Notifications (Firebase)", "Leitor de código de barras (ML Kit)"] },
+    { group: "IA & Dados", icon: "AI", items: ["API Claude (Anthropic)", "API OpenAI", "face-api.js", "MediaPipe", "ONNX Runtime Web", "Pandas", "Chart.js"] },
+    { group: "Mapas & Integrações", icon: "◎", items: ["MapLibre GL", "Leaflet", "PMTiles", "Mercado Pago", "Google Auth", "Zod"] },
+    { group: "Qualidade & Testes", icon: "✓", items: ["Vitest", "PHPUnit", "Playwright", "ESLint", "Prettier", "Laravel Pint"] },
+    { group: "Ferramentas", icon: ">_", items: ["Git", "GitHub", "VS Code", "XAMPP", "npm", "Claude Code"] },
   ],
 
-  /* PROJETOS — os itens abaixo são EXEMPLOS. Substitua pelos seus!
-     - image: print do projeto em assets/projetos/ (ex.: "assets/projetos/loja.webp").
-              Vazio = aparece uma capa neon automática.
-     - category: usado nos filtros (ex.: "Web", "Sistema", "API").
+  /* PROJETOS — levantados da pasta htdocs.
+     - image: print do projeto em assets/projetos/ (vazio = capa neon automática).
      - repo / demo: links do GitHub e do site no ar (vazio = botão some).
      - featured: true mostra o selo "Destaque". */
   projects: [
     {
-      title: "Sistema de Gestão para Comércio",
+      title: "Meu Driver — App para Motoristas",
       description:
-        "Controle de estoque, vendas e clientes para pequenos negócios, com login, relatórios e painel administrativo.",
+        "App completo para motoristas de aplicativo: rastreamento de corridas por GPS em tempo real (inclusive em segundo plano), controle de ganhos e gastos, metas, relatórios, ranking, comunidade e preço de combustível (ANP).",
       image: "",
-      category: "Sistema",
-      tags: ["PHP", "MySQL", "Bootstrap", "JavaScript"],
-      repo: "https://github.com/seuusuario/sistema-comercio",
+      category: "Mobile",
+      tags: ["PHP", "MySQL", "Capacitor", "Android", "MapLibre GL", "Firebase Push", "PWA"],
+      repo: "",
       demo: "",
       featured: true,
     },
     {
-      title: "API REST de Tarefas",
+      title: "Comprador Inteligente",
       description:
-        "API com autenticação e CRUD completo de tarefas, documentada e pronta para ser consumida por qualquer front-end.",
+        "Assistente de compras de supermercado offline-first: listas, leitor de código de barras, orçamento, comparação de preços e sugestões inteligentes, com sincronização na nuvem.",
       image: "",
-      category: "API",
-      tags: ["Node.js", "Express", "MySQL", "JWT"],
-      repo: "https://github.com/seuusuario/api-tarefas",
+      category: "Mobile",
+      tags: ["Vue 3", "TypeScript", "Tailwind", "Supabase", "PowerSync", "SQLite", "Vitest"],
+      repo: "",
+      demo: "",
+      featured: true,
+    },
+    {
+      title: "Reconhecimento Facial com Prova de Vida",
+      description:
+        "Controle de acesso escolar por reconhecimento facial 100% no aparelho, com prova de vida anti-fraude, criptografia AES-256 via Android Keystore, modo totem e foco em LGPD.",
+      image: "",
+      category: "IA",
+      tags: ["JavaScript", "face-api.js", "MediaPipe", "ONNX", "Capacitor", "Java"],
+      repo: "",
+      demo: "",
+      featured: true,
+    },
+    {
+      title: "Loja Virtual (Web + Android)",
+      description:
+        "E-commerce instalável por empresa, com API REST, painel administrativo com permissões, pagamentos via Mercado Pago e app Android próprio.",
+      image: "",
+      category: "Sistema",
+      tags: ["Laravel", "PHP 8.4", "Vue 3", "TypeScript", "MariaDB", "Sanctum", "PHPUnit", "Playwright"],
+      repo: "",
       demo: "",
       featured: false,
     },
     {
-      title: "Landing Page Responsiva",
+      title: "Reserva Direta — Atendimento com IA",
       description:
-        "Página de vendas moderna e otimizada para celular, com animações, formulário de contato e nota alta no Lighthouse.",
+        "Atendente virtual para agências de turismo que responde turistas em vários idiomas e organiza reservas, com painel de conversas.",
       image: "",
-      category: "Web",
-      tags: ["HTML", "CSS", "JavaScript"],
-      repo: "https://github.com/seuusuario/landing-page",
-      demo: "https://seuusuario.github.io/landing-page",
+      category: "IA",
+      tags: ["PHP", "API Claude", "Guzzle", "SQLite"],
+      repo: "",
+      demo: "",
       featured: false,
     },
     {
-      title: "Dashboard de Vendas",
+      title: "Fluxo Financeiro",
       description:
-        "Painel com gráficos interativos que mostra faturamento, produtos mais vendidos e metas do mês.",
+        "Sistema de controle financeiro pessoal com dashboard, gastos fixos, dívidas, cartão de crédito, geração de PDF e recuperação de senha por e-mail.",
+      image: "",
+      category: "Sistema",
+      tags: ["PHP", "MySQL", "JavaScript", "PHPMailer", "mPDF", "OpenAI"],
+      repo: "",
+      demo: "",
+      featured: false,
+    },
+    {
+      title: "Bolão da Copa",
+      description:
+        "Plataforma de bolão com cadastro de participantes, palpites, ranking e controle financeiro do jogo.",
       image: "",
       category: "Web",
-      tags: ["JavaScript", "Chart.js", "PHP"],
-      repo: "https://github.com/seuusuario/dashboard",
+      tags: ["PHP", "MySQL", "MVC"],
+      repo: "",
+      demo: "",
+      featured: false,
+    },
+    {
+      title: "Portal de Afiliados",
+      description:
+        "Site de reviews e vitrine de produtos com blog, quiz de recomendação com captura de leads, rastreamento de cliques e painel admin.",
+      image: "",
+      category: "Web",
+      tags: ["PHP", "MySQL", "MVC", "SEO"],
+      repo: "",
+      demo: "",
+      featured: false,
+    },
+    {
+      title: "Análise de Dados com Python",
+      description:
+        "Aplicação web que processa datasets públicos e exibe estatísticas e gráficos interativos.",
+      image: "",
+      category: "Dados",
+      tags: ["Python", "Flask", "Pandas", "Chart.js"],
+      repo: "",
       demo: "",
       featured: false,
     },
