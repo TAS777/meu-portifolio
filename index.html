@@ -16,6 +16,11 @@
   <link rel="stylesheet" href="css/style.css?v=4">
   <script>
     document.documentElement.classList.add('js');
+    // Sempre abrir no topo: ignora a posição salva e o #seção no endereço.
+    try {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    } catch (e) {}
     try { if (sessionStorage.getItem('booted')) document.documentElement.classList.add('no-boot'); } catch (e) {}
   </script>
 </head>
@@ -165,6 +170,6 @@
   </footer>
 
   <script src="js/data.js?v=5"></script>
-  <script src="js/main.js?v=3"></script>
+  <script src="js/main.js?v=4"></script>
 </body>
 </html>

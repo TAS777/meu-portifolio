@@ -466,7 +466,24 @@
     );
   }
 
+  /* ---------- sempre abrir no topo ----------
+     Links internos rolam até a seção sem gravar #seção no endereço,
+     assim um link copiado/compartilhado abre no início da página. */
+  function keepTopOnOpen() {
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href^="#"]');
+      if (!a) return;
+      const id = a.getAttribute('href').slice(1);
+      const target = id && document.getElementById(id);
+      if (!target) return;
+      e.preventDefault();
+      target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    });
+    window.addEventListener('load', () => window.scrollTo({ top: 0, left: 0, behavior: 'instant' }));
+  }
+
   /* ---------- inicialização ---------- */
+  keepTopOnOpen();
   renderHero();
   renderAbout();
   renderSkills();
