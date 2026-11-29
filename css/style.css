@@ -11,6 +11,11 @@
   --pink: #ff2bd6;
   --green: #39ff14;
   --purple: #9d4dff;
+  /* Cores de destaque por tecnologia (topo do site) */
+  --tech-android: #3ddc84;
+  --tech-js: #f7df1e;
+  --tech-php: #c4a1ff;
+  --tech-claude: #ff8a3d;
   --line: rgba(0, 240, 255, 0.16);
   --card: rgba(11, 13, 20, 0.82);
 
@@ -310,6 +315,17 @@ main, .footer { position: relative; z-index: 1; }
 .chip-float:nth-child(2) { top: 22%; right: -14%; --accent: var(--pink); animation-delay: -1s; }
 .chip-float:nth-child(3) { bottom: 18%; left: -16%; --accent: var(--green); animation-delay: -2s; }
 .chip-float:nth-child(4) { bottom: 4%; right: -6%; --accent: var(--purple); animation-delay: -3s; }
+
+/* Destaque por tecnologia: etiquetas da foto e palavras na frase digitada */
+.tech--android { --accent: var(--tech-android); }
+.tech--js { --accent: var(--tech-js); }
+.tech--php { --accent: var(--tech-php); }
+.tech--claude { --accent: var(--tech-claude); }
+.chip-float[class*="tech--"] { color: var(--accent); border-color: var(--accent); }
+.hero__role .tech-word {
+  color: var(--accent);
+  text-shadow: 0 0 14px color-mix(in srgb, var(--accent) 70%, transparent);
+}
 @keyframes float { 50% { transform: translateY(-12px); } }
 
 .hero__scroll {

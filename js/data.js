@@ -10,8 +10,9 @@ window.PORTFOLIO = {
   // Frases que o efeito de digitação alterna no topo do site.
   roles: [
     "Desenvolvedor Full Stack",
-    "PHP · Laravel · Vue · TypeScript",
+    "PHP · JavaScript · Laravel · Vue",
     "Apps Android com Capacitor",
+    "Desenvolvo com IA no Claude Code",
     "Transformo ideias em código",
   ],
   tagline:
@@ -27,7 +28,16 @@ window.PORTFOLIO = {
   resume: "",
 
   // Etiquetas flutuando ao redor da sua foto (até 4).
-  heroChips: ["PHP", "Vue", "Laravel", "Android"],
+  heroChips: ["PHP", "JavaScript", "Android", "Claude Code"],
+
+  // Palavras destacadas com cor própria nas frases e nas etiquetas acima.
+  // Tons disponíveis (cores em css/style.css): android, js, php, claude.
+  highlights: {
+    "Android": "android",
+    "JavaScript": "js",
+    "PHP": "php",
+    "Claude Code": "claude",
+  },
 
   about: [
     "Olá! Sou **desenvolvedor web** e comecei a programar porque queria entender como as coisas funcionam por trás da tela. Hoje, transformo essa curiosidade em sistemas completos.",

@@ -71,7 +71,10 @@
     if (D.photo) img.src = D.photo;
     else box.classList.add('no-photo');
 
-    $('#photoChips').innerHTML =(D.heroChips || []).slice(0, 4).map((c) => `<span class="chip-float">${esc(c)}</span>`).join('');
+    $('#photoChips').innerHTML = (D.heroChips || []).slice(0, 4).map((c) => {
+      const tone = (D.highlights || {})[c];
+      return `<span class="chip-float${tone ? ` tech--${esc(tone)}` : ''}">${esc(c)}</span>`;
+    }).join('');
   }
 
   function renderAbout() {
@@ -242,14 +245,42 @@
     requestAnimationFrame(frame);
   }
 
+  // Marca, letra a letra, qual tecnologia (D.highlights) cada caractere pertence.
+  function toneMap(word) {
+    const tones = new Array(word.length).fill('');
+    Object.entries(D.highlights || {}).forEach(([term, tone]) => {
+      let at = word.indexOf(term);
+      while (at !== -1) {
+        for (let k = at; k < at + term.length; k++) tones[k] = tone;
+        at = word.indexOf(term, at + term.length);
+      }
+    });
+    return tones;
+  }
+
+  // Monta o trecho já digitado, envolvendo as tecnologias em <span> colorido.
+  function paintTyped(word, tones, n) {
+    let html = '', k = 0;
+    while (k < n) {
+      const tone = tones[k];
+      let j = k;
+      while (j < n && tones[j] === tone) j++;
+      const part = esc(word.slice(k, j));
+      html += tone ? `<span class="tech-word tech--${esc(tone)}">${part}</span>` : part;
+      k = j;
+    }
+    return html;
+  }
+
   function typeLoop(el, words) {
     if (!words?.length) return;
-    if (reduceMotion) { el.textContent = words[0]; return; }
+    const maps = words.map(toneMap);
+    if (reduceMotion) { el.innerHTML = paintTyped(words[0], maps[0], words[0].length); return; }
     let w = 0, i = 0, deleting = false;
     const tick = () => {
       const word = words[w];
       i += deleting ? -1 : 1;
-      el.textContent = word.slice(0, i);
+      el.innerHTML = paintTyped(word, maps[w], i);
       let delay = deleting ? 35 : 80;
       if (!deleting && i === word.length) { deleting = true; delay = 1900; }
       else if (deleting && i === 0) { deleting = false; w = (w + 1) % words.length; delay = 350; }
