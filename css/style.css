@@ -460,6 +460,8 @@ main, .footer { position: relative; z-index: 1; }
 .project__media { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--bg-2); }
 .project__media img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.85); transition: transform .6s, filter .6s; }
 .project:hover .project__media img { transform: scale(1.07); filter: saturate(1.15); }
+/* imageFit: "contain" no data.js — mostra a imagem inteira, sem cortar as bordas */
+.project__media img.fit-contain { object-fit: contain; }
 .project__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, var(--bg-2), transparent 55%); pointer-events: none; }
 .project__placeholder {
   position: absolute; inset: 0; display: none; place-items: center;

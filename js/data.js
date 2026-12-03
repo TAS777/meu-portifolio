@@ -66,7 +66,8 @@ window.PORTFOLIO = {
   ],
 
   /* PROJETOS — levantados da pasta htdocs.
-     - image: print do projeto em assets/projetos/ (vazio = capa neon automática).
+     - image: capa do projeto, ideal 1280x720 (16:9). Vazio = capa neon automática.
+     - imageFit: "contain" mostra a imagem inteira (use se ela não for 16:9).
      - repo / demo: links do GitHub e do site no ar (vazio = botão some).
      - featured: true mostra o selo "Destaque". */
   projects: [
@@ -74,7 +75,8 @@ window.PORTFOLIO = {
       title: "Meu Driver — App para Motoristas",
       description:
         "App completo para motoristas de aplicativo: rastreamento de corridas por GPS em tempo real (inclusive em segundo plano), controle de ganhos e gastos, metas, relatórios, ranking, comunidade e preço de combustível (ANP).",
-      image: "",
+      image: "assets/img/apps/meu-driver/capa.jpg",
+      imageFit: "contain", // capa 2:1 inteira, sem cortar os textos das bordas
       category: "Mobile",
       tags: ["PHP", "MySQL", "Capacitor", "Android", "MapLibre GL", "Firebase Push", "PWA"],
       repo: "",

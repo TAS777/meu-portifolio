@@ -114,7 +114,7 @@
       .map((p, i) => `
         <article class="project reveal" data-category="${esc(p.category)}" style="--d:${(i % 3) * 0.12}s">
           <div class="project__media${p.image ? '' : ' no-img'}">
-            ${p.image ? `<img src="${esc(p.image)}" alt="Tela do projeto ${esc(p.title)}" loading="lazy">` : ''}
+            ${p.image ? `<img src="${esc(p.image)}" alt="Tela do projeto ${esc(p.title)}" loading="lazy"${p.imageFit === 'contain' ? ' class="fit-contain"' : ''}>` : ''}
             <div class="project__placeholder" aria-hidden="true"><span>${esc(initials(p.title))}</span></div>
             ${p.featured ? '<span class="project__badge">★ Destaque</span>' : ''}
           </div>
