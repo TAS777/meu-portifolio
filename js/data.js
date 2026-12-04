@@ -87,7 +87,7 @@ window.PORTFOLIO = {
       title: "Comprador Inteligente",
       description:
         "Assistente de compras de supermercado offline-first: listas, leitor de código de barras, orçamento, comparação de preços e sugestões inteligentes, com sincronização na nuvem.",
-      image: "",
+      image: "assets/img/apps/comprador-inteligente/comprador.jpg",
       category: "Mobile",
       tags: ["Vue 3", "TypeScript", "Tailwind", "Supabase", "PowerSync", "SQLite", "Vitest"],
       repo: "",
@@ -98,7 +98,7 @@ window.PORTFOLIO = {
       title: "Reconhecimento Facial com Prova de Vida",
       description:
         "Controle de acesso escolar por reconhecimento facial 100% no aparelho, com prova de vida anti-fraude, criptografia AES-256 via Android Keystore, modo totem e foco em LGPD.",
-      image: "",
+      image: "assets/img/apps/controle-de-acesso/controle-de-acesso.jpg",
       category: "IA",
       tags: ["JavaScript", "face-api.js", "MediaPipe", "ONNX", "Capacitor", "Java"],
       repo: "",
@@ -109,7 +109,7 @@ window.PORTFOLIO = {
       title: "Loja Virtual (Web + Android)",
       description:
         "E-commerce instalável por empresa, com API REST, painel administrativo com permissões, pagamentos via Mercado Pago e app Android próprio.",
-      image: "",
+      image: "assets/img/apps/loja-virtual/loja-virtual.jpg",
       category: "Sistema",
       tags: ["Laravel", "PHP 8.4", "Vue 3", "TypeScript", "MariaDB", "Sanctum", "PHPUnit", "Playwright"],
       repo: "",
