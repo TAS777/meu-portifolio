@@ -120,7 +120,7 @@ window.PORTFOLIO = {
       title: "Reserva Direta — Atendimento com IA",
       description:
         "Atendente virtual para agências de turismo que responde turistas em vários idiomas e organiza reservas, com painel de conversas.",
-      image: "",
+      image: "assets/img/apps/reserva-direta/reserva-direta.jpg",
       category: "IA",
       tags: ["PHP", "API Claude", "Guzzle", "SQLite"],
       repo: "",
@@ -131,7 +131,7 @@ window.PORTFOLIO = {
       title: "Portal de Afiliados",
       description:
         "Site de reviews e vitrine de produtos com blog, quiz de recomendação com captura de leads, rastreamento de cliques e painel admin.",
-      image: "",
+      image: "assets/img/apps/portal-de-afiliados/portal-de-afiliados.jpg",
       category: "Web",
       tags: ["PHP", "MySQL", "MVC", "SEO"],
       repo: "",
