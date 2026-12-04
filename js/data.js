@@ -56,10 +56,10 @@ window.PORTFOLIO = {
   // Levantado a partir dos projetos reais (htdocs): manifests, imports e CDNs.
   skills: [
     { group: "Front-end", icon: "</>", items: ["HTML5", "CSS3", "JavaScript (ES Modules)", "TypeScript", "Vue 3", "Pinia", "Vue Router", "Tailwind CSS", "Bootstrap", "Vite", "PWA / Service Worker"] },
-    { group: "Back-end", icon: "{ }", items: ["PHP 8", "Laravel", "Laravel Sanctum", "APIs REST", "MVC", "Composer", "PHPMailer", "Cron jobs", "Python", "Flask"] },
+    { group: "Back-end", icon: "{ }", items: ["PHP 8", "Laravel", "Laravel Sanctum", "APIs REST", "MVC", "Composer", "PHPMailer", "Cron jobs"] },
     { group: "Banco de dados", icon: "DB", items: ["MySQL / MariaDB", "PostgreSQL", "Supabase (Auth + RLS)", "SQLite", "PowerSync (offline-first)", "PDO", "Modelagem de dados"] },
     { group: "Mobile", icon: "[▯]", items: ["Capacitor (Android)", "Plugins nativos em Java", "GPS / Geolocalização", "Push Notifications (Firebase)", "Leitor de código de barras (ML Kit)"] },
-    { group: "IA & Dados", icon: "AI", items: ["API Claude (Anthropic)", "API OpenAI", "face-api.js", "MediaPipe", "ONNX Runtime Web", "Pandas", "Chart.js"] },
+    { group: "IA & Dados", icon: "AI", items: ["API Claude (Anthropic)", "API OpenAI", "face-api.js", "MediaPipe", "ONNX Runtime Web", "Chart.js"] },
     { group: "Mapas & Integrações", icon: "◎", items: ["MapLibre GL", "Leaflet", "PMTiles", "Mercado Pago", "Google Auth", "Zod"] },
     { group: "Qualidade & Testes", icon: "✓", items: ["Vitest", "PHPUnit", "Playwright", "ESLint", "Prettier", "Laravel Pint"] },
     { group: "Ferramentas", icon: ">_", items: ["Git", "GitHub", "VS Code", "XAMPP", "npm", "Claude Code"] },
@@ -128,34 +128,12 @@ window.PORTFOLIO = {
       featured: false,
     },
     {
-      title: "Fluxo Financeiro",
-      description:
-        "Sistema de controle financeiro pessoal com dashboard, gastos fixos, dívidas, cartão de crédito, geração de PDF e recuperação de senha por e-mail.",
-      image: "",
-      category: "Sistema",
-      tags: ["PHP", "MySQL", "JavaScript", "PHPMailer", "mPDF", "OpenAI"],
-      repo: "",
-      demo: "",
-      featured: false,
-    },
-    {
       title: "Portal de Afiliados",
       description:
         "Site de reviews e vitrine de produtos com blog, quiz de recomendação com captura de leads, rastreamento de cliques e painel admin.",
       image: "",
       category: "Web",
       tags: ["PHP", "MySQL", "MVC", "SEO"],
-      repo: "",
-      demo: "",
-      featured: false,
-    },
-    {
-      title: "Análise de Dados com Python",
-      description:
-        "Aplicação web que processa datasets públicos e exibe estatísticas e gráficos interativos.",
-      image: "",
-      category: "Dados",
-      tags: ["Python", "Flask", "Pandas", "Chart.js"],
       repo: "",
       demo: "",
       featured: false,
